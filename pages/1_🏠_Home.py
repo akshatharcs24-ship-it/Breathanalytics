@@ -12,7 +12,7 @@ apply_theme()
 
 with st.sidebar:
     render_sidebar_brand("National Overview")
-    year_filter = st.slider("Filter Year Range", 2015, 2020, (2015, 2020))
+    year_filter = st.slider("Filter Year Range", 2015, 2026, (2015, 2026))
 
 df_all = load_data()
 df = df_all[df_all["Year"].between(*year_filter)]
@@ -135,4 +135,4 @@ with col_b:
         )
 
 st.markdown("---")
-st.caption("Data: CPCB daily readings via Kaggle (2015–2020) · Built with Streamlit & Plotly · BreathAnalytics")
+st.caption("Data: CPCB daily readings via Kaggle (2015–2020) + Synthetic Extended (2020–2026) · Built with Streamlit & Plotly · BreathAnalytics")

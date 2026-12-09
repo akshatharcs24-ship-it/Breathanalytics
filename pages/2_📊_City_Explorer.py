@@ -17,7 +17,7 @@ with st.sidebar:
     render_sidebar_brand("City Explorer")
     city = st.selectbox("Select City", cities, index=cities.index("Bengaluru") if "Bengaluru" in cities else 0)
     freq = st.radio("Trend Frequency", ["Daily", "Monthly", "Yearly"], index=1)
-    year_range = st.slider("Year Range", 2015, 2020, (2015, 2020))
+    year_range = st.slider("Year Range", 2015, 2026, (2015, 2026))
 
 freq_map = {"Daily": "D", "Monthly": "ME", "Yearly": "YE"}
 

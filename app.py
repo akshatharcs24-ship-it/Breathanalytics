@@ -32,7 +32,7 @@ st.markdown(
         <h1 class="hero-title">BreathAnalytics</h1>
         <p class="hero-subtitle">
             An interactive data analysis and visualization platform exploring CPCB pollution readings across
-            Indian cities (2015–2020), lockdown impact, pollutant drivers, Random Forest forecasting,
+            Indian cities (2015–2026), lockdown impact, pollutant drivers, Random Forest forecasting,
             and field survey insights comparing public perception against real air quality data.
         </p>
     </div>
@@ -135,7 +135,7 @@ for row_start in range(0, len(modules), 3):
 st.markdown(
     """
     <div class="footer-note">
-        BreathAnalytics · Dataset: CPCB Daily Air Quality Readings (2015–2020) &amp; Primary Awareness Survey
+        BreathAnalytics · Dataset: CPCB Daily Air Quality Readings (2015–2026) &amp; Primary Awareness Survey
     </div>
     """,
     unsafe_allow_html=True,

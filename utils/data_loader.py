@@ -10,7 +10,10 @@ import numpy as np
 import os
 import streamlit as st
 
-DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "city_day.csv")
+# Use full dataset (2015–2026) if available, fall back to original
+_FULL_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "city_day_full.csv")
+_ORIG_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "city_day.csv")
+DATA_PATH  = _FULL_PATH if os.path.exists(_FULL_PATH) else _ORIG_PATH
 
 AQI_COLORS = {
     "Good":      "#00b050",

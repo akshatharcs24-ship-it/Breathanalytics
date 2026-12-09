@@ -30,7 +30,7 @@ def _logo_data_uri() -> str:
     return ""
 
 
-def apply_theme(active_subtitle: str = "Air Quality Intelligence · India (2015–2020)") -> None:
+def apply_theme(active_subtitle: str = "Air Quality Intelligence · India (2015–2026)") -> None:
     """Inject global CSS for a cohesive, modern dark-emerald web dashboard look."""
     st.markdown(
         """
