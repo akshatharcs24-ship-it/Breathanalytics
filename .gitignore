@@ -1,9 +1,24 @@
+# Data files (too large for GitHub)
+data/city_day.csv
+data/city_day_full.csv
+data/city_day_extended.csv
+data/city_day_2020_2026.csv
+data/weather_data.csv
+
+# Python
 __pycache__/
-*.py[cod]
-*$py.class
-.venv/
+*.pyc
+*.pyo
+.env
 venv/
 env/
-.DS_Store
-Thumbs.db
-*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Survey responses (personal data)
+data/survey_responses.csv
+
+# PPT generator outputs (can be regenerated)
+BreathAnalytics_Presentation.pptx
+BreathAnalytics_Workflow.pptx

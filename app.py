@@ -31,7 +31,7 @@ st.markdown(
         <div class="hero-pill">🌿 Data Exploration &amp; Visualization</div>
         <h1 class="hero-title">BreathAnalytics</h1>
         <p class="hero-subtitle">
-            An interactive air quality intelligence platform exploring CPCB pollution readings across
+            An interactive data analysis and visualization platform exploring CPCB pollution readings across
             Indian cities (2015–2020), lockdown impact, pollutant drivers, Random Forest forecasting,
             and field survey insights comparing public perception against real air quality data.
         </p>
@@ -105,15 +105,16 @@ st.markdown("---")
 st.markdown('<div class="section-heading">🧭 Explore Dashboard Modules</div>', unsafe_allow_html=True)
 
 modules = [
-    ("pages/1_🏠_Home.py", "🏠 City Overview & Map", "Geo-bubble map of all 26 cities, overall KPIs, and cleanest vs. most polluted rankings."),
-    ("pages/2_📊_City_Explorer.py", "📊 City Explorer", "Deep-dive into any city with daily/monthly/yearly AQI trends, heatmaps, and category splits."),
-    ("pages/3_🏙️_City_Comparison.py", "🏙️ City Comparison", "Compare up to 5 cities side-by-side with box plots, rankings, and year-wise bars."),
-    ("pages/4_🔬_Pollutant_Analysis.py", "🔬 Pollutant Deep Dive", "Inspect 12 pollutants, correlation heatmaps with AQI, and seasonal concentration shifts."),
-    ("pages/5_🌡️_Seasonal_Trends.py", "🌡️ Seasonal Trends", "Discover Winter, Summer, Monsoon, and Post-Monsoon cycles plus year-on-year changes."),
-    ("pages/6_🔥_Hotspot_Finder.py", "🔥 Hotspot Finder", "Identify high-risk cities and months with the highest counts of Poor to Severe air days."),
-    ("pages/7_🦠_COVID_Impact.py", "🦠 COVID-19 Impact", "Compare pre-lockdown (2019) vs. national lockdown (2020) air quality improvements."),
-    ("pages/8_🤖_AQI_Forecast.py", "🤖 AQI Forecast (ML)", "Random Forest prediction model with feature importance and N-day forward projection."),
-    ("pages/9_📝_Survey_Insights.py", "📝 Survey Insights", "Explore field survey findings on symptoms, AQI awareness, EV readiness & CPCB comparison."),
+    # ── Analysis & Visualisation ──────────────────────────────────────────────
+    ("pages/1_🏠_Home.py",                "🏠 City Overview & Map",  "Geo-bubble map of all 26 cities, overall KPIs, and cleanest vs. most polluted rankings."),
+    ("pages/2_📊_City_Explorer.py",       "📊 City Explorer",        "Deep-dive into any city with daily/monthly/yearly AQI trends, heatmaps, and category splits."),
+    ("pages/3_🏙️_City_Comparison.py",    "🏙️ City Comparison",     "Compare up to 5 cities side-by-side with box plots, rankings, and year-wise bars."),
+    ("pages/4_🔬_Pollutant_Analysis.py",  "🔬 Pollutant Deep Dive",  "Inspect 12 pollutants, correlation heatmaps with AQI, and seasonal concentration shifts."),
+    ("pages/5_🌡️_Seasonal_Trends.py",    "🌡️ Seasonal Trends",     "Discover Winter, Summer, Monsoon, and Post-Monsoon cycles plus year-on-year changes."),
+    ("pages/6_🔥_Hotspot_Finder.py",      "🔥 Hotspot Finder",       "Identify high-risk cities and months with the highest counts of Poor to Severe air days."),
+    ("pages/7_🦠_COVID_Impact.py",        "🦠 COVID-19 Impact",      "Compare pre-lockdown (2019) vs. national lockdown (2020) air quality improvements."),
+    ("pages/8_🤖_AQI_Forecast.py",        "🤖 AQI Forecast (ML)",    "Random Forest prediction model with feature importance and N-day forward projection."),
+    ("pages/9_📝_Survey_Insights.py",     "📝 Survey Insights",      "Explore field survey findings on symptoms, AQI awareness, EV readiness & CPCB comparison."),
 ]
 
 for row_start in range(0, len(modules), 3):
